@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cloud Accounting Solutions</title>
+
+<style>
+:root{
+    --color-xgrey:#E0E0E0;
+    --color-xwhite:#FFFFFF;
+    --color-jack:#dfdede;
+    --color-primary:#a645df;
+    --color-primary-rgb:152,89,227;
+    --color-primary-accent:#542ac3;
+    --color-secondary:#f56691;
+    --color-secondary--accent:#fe7ea9;
+    --color-white:#ffffff;
+    --color-black:#000000;
+    --color-grey:#525252;
+    --color-grey-rgb:132,145,165;
+
+    --primary-linear-gradient: linear-gradient(90deg,
+        rgb(4, 3, 37)0%,
+        rgb(89, 43, 150)25%,
+        rgb(174, 83, 227)100%
+    );
+
+    --secondary-linear-gradient: linear-gradient(90deg,
+        rgba(55,99,151,1) 0%,
+        rgba(254,126,169,1) 100%  
+    );
+
+    --xprimary-linear-gradient: linear-gradient(90deg,
+     rgb(136, 32, 221)0%,
+     rgb(201, 59, 214)100%); 
+
+    --box-shadow: rgba(0, 0, 0, 0.158) 0px 4px 12px;
+}
+
+body{
+    font-family: "Segoe UI", system-ui, sans-serif;
+    margin: 0;
+    background: var(--primary-linear-gradient);
+    color: var(--color-white);
+    line-height: 1.7;
+} 
+
+ .lo8{
+    float: left;
+    margin-top: 13px;
+    margin-left :20px;
+}
+
+/* ===== SECTION ===== */
+.cloud-section{
+    padding: 80px 8%;
+}
+
+/* ===== HEADINGS ===== */
+.cloud-section h1{
+    font-size: 38px;
+    color: var(--color-white);
+    margin-bottom: 15px;
+}
+
+.cloud-section .intro{
+    max-width: 750px;
+    font-size: 17px;
+    color: var(--color-white);
+    margin-bottom: 50px;
+}
+
+/* ===== FEATURES GRID ===== */
+.features{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px;
+    margin-bottom: 50px;
+}
+
+.feature{
+    border-left: 4px solid var(--color-primary);
+    padding-left: 20px;
+}
+
+.feature h3{
+    margin: 0 0 10px;
+    color: var(--color-white);
+    font-size: 18px;
+}
+
+.feature p{
+    margin: 0;
+    font-size: 15px;
+}
+
+/* ===== SOFTWARE LIST ===== */
+.software{
+    margin-top: 30px;
+}
+
+.software h2{
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.software ul{
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.software li{
+    padding: 10px 18px;
+    border-radius: 25px;
+    font-size: 14px;
+}
+
+/* ===== CTA ===== */
+.cloud-cta{
+    margin-top: 60px;
+}
+
+.cloud-cta a{
+    display: inline-block;
+    padding: 14px 34px;
+    border-radius: 30px;
+    background: var(--color-white);
+    color: var(--color-grey);
+    text-decoration: none;
+    font-size: 15px;
+    transition: 0.3s ease;
+}
+
+.cloud-cta a:hover{
+    background: var(--xprimary-linear-gradient); 
+    color: var(--color-white);
+} 
+.badge{
+  display:inline-block;
+  background: rgba(255,255,255,0.12);
+  padding:0.35rem 1rem;
+  border-radius:20px;
+  font-size:0.85rem;
+  margin-bottom:1rem;
+} 
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:900px){ 
+    .cloud-cta a{ 
+        display: inline-block;
+        color: var(--color-grey);
+        background-color: var(--color-white);
+    } 
+    .cloud-cta a:hover{
+    background: var(--xprimary-linear-gradient); 
+    color: var(--color-white);
+}
+    .features{
+        grid-template-columns: 1fr;
+    }
+    .cloud-section h1{
+        font-size: 30px;
+    }
+}
+  
+</style>
+</head>
+
+<body> 
+    <a href="index.html"><img src="logo1-removebg-preview.png" width="120px" class="lo8"></a>
+
+
+<section class="cloud-section">
+
+    <span class="badge">Accounting Services in Kenya</span>
+
+    <h1>Cloud Accounting Services</h1>
+    <p class="intro">
+        Our cloud accounting solutions help Kenyan businesses manage finances securely and efficiently from anywhere.
+        We set you up with the right system, guide you through onboarding, and provide ongoing support as your business grows.
+    </p>
+
+    <div class="features">
+        <div class="feature">
+            <h3>Account Setup</h3>
+            <p>
+                Professional setup of your cloud accounting system, including company details, tax configuration, and secure user access.
+            </p>
+        </div>
+
+        <div class="feature">
+            <h3>Training & Onboarding</h3>
+            <p>
+                Simple, hands-on training to help you confidently record transactions, manage reports, and understand your finances.
+            </p>
+        </div>
+
+        <div class="feature">
+            <h3>Updates & Maintenance</h3>
+            <p>
+                Ongoing system updates and support to keep your data accurate, organized, and reliable.
+            </p>
+        </div>
+    </div>
+
+    <div class="software">
+        <h2>Supported Cloud Accounting </h2>
+        <ul>
+            <li>QuickBooks Online</li>
+            <li>Zoho Books</li>
+            <li>Sage Business Cloud</li>
+            <li>Xero</li> 
+            <li>Odo</li>
+        </ul>
+    </div>
+
+    <div class="cloud-cta">
+        <a href="Cloud.html">View Rate</a>
+        <a href="index.html?service=Cloud%20Accounting%20Solutions#contact" class="btn-home">Get Quote</a></div> 
+    </div>
+ 
+</section>
+
+</body>
+</html>

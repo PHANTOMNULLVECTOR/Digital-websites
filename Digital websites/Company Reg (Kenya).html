@@ -1,0 +1,234 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Company Registration (Kenya) | Atas ProServe</title>
+
+  <style>
+    :root{ 
+      --color-xgrey:#E0E0E0;
+      --color-xwhite:#FFFFFF;
+      --color-jack:#dfdede;
+      --color-primary:#a645df;
+      --color-primary-rgb:152,89,227;
+      --color-primary-accent:#542ac3;
+      --color-secondary:#f56691;
+      --color-secondary--accent:#fe7ea9;
+      --color-white:#ffffff;
+      --color-black:#000000;
+      --color-grey:#525252;
+      --color-grey-rgb:132,145,165;
+
+      --primary-linear-gradient: linear-gradient(90deg,
+        rgb(4, 3, 37) 0%,
+        rgb(89, 43, 150) 25%,
+        rgb(174, 83, 227) 100%
+      ); 
+      --xprimary-linear-gradient: linear-gradient(90deg,
+     rgb(136, 32, 221)0%,
+     rgb(201, 59, 214)100%);  
+
+      --box-shadow: rgba(0, 0, 0, 0.158) 0px 4px 12px;
+    }
+
+    *{
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", Arial, sans-serif;
+    }
+
+    body{
+      background: var(--primary-linear-gradient);
+      color: var(--color-white);
+      min-height: 100vh;
+    }
+
+    .container{
+      max-width: 1200px;
+      margin: auto;
+      padding: 80px 20px;
+    }
+
+    h1{
+      font-size: 2.6rem;
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+
+    .intro{
+      max-width: 850px;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: var(--color-xgrey);
+      margin-bottom: 40px;
+    }
+
+    h3{
+      font-size: 1.35rem;
+      margin-bottom: 35px;
+    }
+
+    .services-grid{
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 35px 50px;
+    }
+
+    .service-box{
+      position: relative;
+      padding-left: 22px;
+    }
+
+    .service-box::before{
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 6px;
+      width: 4px;
+      height: 42px;
+      background: var(--color-secondary);
+      border-radius: 4px;
+    }
+
+    .service-box h4{
+      font-size: 1.15rem;
+      margin-bottom: 10px;
+    }
+
+    .service-box p{
+      font-size: 0.95rem;
+      line-height: 1.6;
+      color: var(--color-xgrey);
+    }
+
+    .btn-wrapper{
+      margin-top: 55px;
+    }
+
+    .btn{
+      background: var(--color-white);
+      color: var(--color-grey);
+      padding: 14px 36px;
+      border-radius: 40px;
+      font-weight: 600;
+      text-decoration: none;
+      box-shadow: var(--box-shadow);
+      transition: all 0.3s ease;
+      display: inline-block;
+    }
+
+    .btn:hover{
+      background: var(--xprimary-linear-gradient);
+      color: var(--color-white);
+      transform: translateY(-2px);
+    }
+
+    /* Responsive */
+    @media (max-width: 900px){
+      h1{
+        font-size: 2.2rem;
+      }
+      .services-grid{
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 480px){
+      .container{
+        padding: 60px 16px;
+      }
+      h1{
+        font-size: 1.9rem;
+      }
+      .intro{
+        font-size: 0.95rem;
+      }
+    } 
+    .badge{ 
+  margin-top: 1.5rem; 
+  display:inline-block;
+  background: rgba(255,255,255,0.12);
+  padding:0.35rem 1rem;
+  border-radius:20px;
+  font-size:0.85rem;
+  margin-bottom:3rem;
+} 
+
+ .lo8{
+    float: left;
+    margin-top: 13px;
+    margin-left :20px;
+}
+  </style>
+</head>
+
+<body> 
+    <a href="index.html"><img src="logo1-removebg-preview.png" width="120px" class="lo8"></a>
+
+  <main class="container"> 
+    <span class="badge">Company Registration Tax Services </span>
+    <h1>Company Registration Services in Kenya</h1>
+
+    <p class="intro">
+      We make starting your business in Kenya simple, fast, and compliant. From registration to official documentation, we guide you through every step so you can focus on growing your business.
+    </p>
+
+    <h3>Our company registration services include:</h3>
+
+    <div class="services-grid">
+
+      <div class="service-box">
+        <h4>Business Name Registration</h4>
+        <p>
+          Secure and register your business name with the relevant authorities quickly and correctly.
+        </p>
+      </div>
+
+      <div class="service-box">
+        <h4>Private & Limited Company Setup</h4>
+        <p>
+          Complete guidance on registering private and limited companies, including compliance with Kenyan corporate laws.
+        </p>
+      </div>
+
+      <div class="service-box">
+        <h4>Document Preparation & Submission</h4>
+        <p>
+          We prepare all required forms, agreements, and supporting documents for seamless registration.
+        </p>
+      </div>
+
+      <div class="service-box">
+        <h4>Certificate of Incorporation & PIN Registration</h4>
+        <p>
+          Assistance with obtaining your Certificate of Incorporation, KRA PIN, and other official registrations.
+        </p>
+      </div>
+
+      <div class="service-box">
+        <h4>Regulatory Compliance Guidance</h4>
+        <p>
+          Expert advice to ensure your new business meets all government regulations, licenses, and tax requirements.
+        </p>
+      </div>
+
+      <div class="service-box">
+        <h4>Follow-up & Post-Registration Support</h4>
+        <p>
+          We help with post-registration steps like opening business bank accounts and maintaining corporate compliance.
+        </p>
+      </div>
+
+    </div>
+
+    <div class="btn-wrapper">
+      <a href="company Rate card.html" class="btn">View Rate</a>
+      <a href="index.html?service=Cloud%20Accounting%20Solutions#contact" class="btn">Get Quote</a>
+    </div>
+  </main>
+
+</body>
+</html>

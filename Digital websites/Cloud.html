@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cloud Accounting Pricing</title>
+
+  <style>
+    :root{
+        --xprimary-linear-gradient: linear-gradient(90deg,
+    rgb(136, 32, 221)0%,
+     rgb(201, 59, 214)100%); 
+    }
+    /* =========================
+       GLOBAL STYLES
+    ========================== */
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Poppins', sans-serif;
+    } 
+
+ .lo8{
+    float: left;
+    margin-top: 13px;
+    margin-left :20px;
+}
+
+    body{
+      min-height:100vh;
+      background:linear-gradient(135deg,#0f0c29,#302b63,#24243e);
+      color:#fff;
+    }
+
+    section{
+      max-width:1400px;
+      margin:auto;
+      padding:90px 20px;
+    }
+
+    h1,h2{
+      text-align:center;
+    }
+
+    /* =========================
+       HEADINGS
+    ========================== */
+    h1{
+      font-size:clamp(30px,4vw,46px);
+      margin-bottom:10px;
+    }
+
+    .subtitle{
+      text-align:center;
+      opacity:0.85;
+      margin-bottom:60px;
+    }
+
+    .category-title{
+      font-size:clamp(26px,3vw,34px);
+      margin-bottom: 20px;
+      margin-top: 20px;
+    }
+
+    /* =========================
+       PRICING GRID
+    ========================== */
+    .pricing-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit, minmax(420px, 1fr));
+      gap:40px;
+    }
+
+    /* =========================
+       CARD
+    ========================== */
+    .card{
+      background:linear-gradient(135deg,#7b2ff7,#5f0fe6);
+      border-radius:30px;
+      padding:60px 55px;
+      box-shadow:0 30px 60px rgba(0,0,0,0.45);
+      transition:0.3s ease;
+    }
+
+    .card:hover{
+      transform:translateY(-10px);
+    }
+
+    .card h3{
+      font-size:28px;
+      margin-bottom:15px;
+    }
+
+    .tag{
+      opacity:0.85;
+      margin-bottom:28px;
+    }
+
+    .price{
+      font-size:38px;
+      font-weight:700;
+      margin-top:25px; 
+      margin-bottom: 10px;
+    }
+
+    .price span{ 
+      margin-top: 12px;
+      font-size:16px;
+      font-weight:400;
+    }
+
+    .feature p{
+      font-size:20px; 
+      margin-top: 12px;
+      margin-bottom:10px;
+      opacity:0.95;
+    }
+
+    /* =========================
+       BUTTON
+    ========================== */
+    .btn{
+      display:inline-block;
+      margin-top:0px;
+      padding:16px 40px;
+      background:#fff;
+      color:#5f0fe6;
+      border-radius:40px;
+      font-weight:600;
+      text-decoration:none;
+      transition:0.3s ease;
+    }
+
+    .btn:hover{
+      background:linear-gradient(90deg, rgb(136, 32, 221), rgb(201, 59, 214)); 
+      color:#fff;
+      transform:translateY(-2px);
+    } 
+
+    .tip p{ 
+      font-size:24px;
+      text-align: center;
+      color: #e4b867;
+      margin-bottom: 40px;
+    }
+
+    /* =========================
+       RESPONSIVE
+    ========================== */
+    @media (max-width: 768px){
+      .pricing-grid{
+        grid-template-columns:1fr;
+      }
+
+      .card{
+        padding:40px 30px;
+      }
+
+        .price{
+        font-size:32px;
+      }
+    } 
+
+  </style>
+</head>
+
+<body> 
+ <a href="index.html"><img src="logo1-removebg-preview.png" width="120px" class="lo8"></a>
+
+<section>
+
+  <h1>Cloud Accounting Pricing</h1>
+
+  <h2 class="category-title">This are the Software Accounts we recommend for clients</h2> 
+
+  <div class="tip"><p class="tip">QuickBooks Online • Zoho Books • Sage Business Cloud • Xero • Odoo</p></div>
+   
+  <div class="pricing-grid">
+
+    <!-- CARD 1 -->
+    <div class="card">
+      <h3>Our Rate Card</h3> <div class="feature">
+      <p class="feature">Account Setup:</p>
+      <p class="feature">Training & Onboarding:</p>
+      <p class="feature">Updates & Maintenance:</p> </div>
+         <div class="price">
+        KES 5,000
+         </div>
+   <a href="index.html?service=Cloud%20Accounting%20Solutions#contact" class="btn">
+  Get a Quote
+</a>
+ 
+
+
+  </div>
+
+</section>
+
+</body>
+</html>

@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Web Development & Web Design</title>
+<style>
+:root{
+  --color-xgrey:#E0E0E0;
+  --color-xwhite:#FFFFFF;
+  --color-jack:#dfdede;
+  --color-primary:#a645df;
+  --color-primary-rgb:152,89,227;
+  --color-primary-accent:#542ac3;
+  --color-secondary:#f56691;
+  --color-secondary--accent:#fe7ea9;
+  --color-white:#ffffff;
+  --color-black:#000000;
+  --color-grey:#525252;
+  --color-grey-rgb:132,145,165;
+  --primary-linear-gradient: linear-gradient(90deg, rgb(4, 3, 37)0%, rgb(89, 43, 150)25%, rgb(174, 83, 227)100% );
+  --secondary-linear-gradient: linear-gradient(90deg, rgba(55,99,151,1) 0%, rgba(254,126,169,1) 100% );
+  --xprimary-linear-gradient: linear-gradient(90deg, rgb(136, 32, 221)0%, rgb(201, 59, 214)100%);
+  --box-shadow: rgba(0, 0, 0, 0.158) 0px 4px 12px;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+  background:var(--primary-linear-gradient);
+  color:var(--color-white);
+}
+
+.section{
+  padding:80px 8%;
+}
+
+.section h1{
+  font-size:2.5rem;
+  margin-bottom:20px;
+}
+
+.section p{
+  max-width:800px;
+  line-height:1.7;
+  color:var(--color-xgrey);
+}
+
+.services{
+  margin-top:60px;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:40px;
+}
+
+.service-item h3{
+  font-size:1.2rem;
+  margin-bottom:10px;
+  position:relative;
+  padding-left:15px;
+}
+
+.service-item h3::before{
+  content:"";
+  position:absolute;
+  left:0;
+  top:4px;
+  width:4px;
+  height:20px;
+  background:var(--color-secondary);
+  border-radius:2px;
+}
+
+.service-item p{
+  font-size:0.95rem;
+  color:var(--color-xgrey);
+}
+
+.why{
+  margin-top:120px;
+}
+
+.why h2{
+  font-size:2rem;
+  margin-bottom:15px;
+}
+
+.why ul{
+  margin-top:20px;
+  list-style:disc;
+  padding-left:20px;
+}
+
+.why li{
+  margin-bottom:10px;
+  color:var(--color-xgrey);
+}
+
+.cta{
+  margin-top:80px;
+}
+
+.cta h2{
+  font-size:2rem;
+  margin-bottom:10px;
+}
+
+.cta p{
+  max-width:700px;
+}
+
+.btn{
+  display:inline-block;
+  margin-top:25px;
+  padding:14px 34px;
+  background:var(--color-white);
+  color:var(--color-grey);
+  border-radius:30px;
+  text-decoration:none;
+  font-weight:600;
+  box-shadow:var(--box-shadow);
+  transition: all 0.3s ease;
+}
+
+/* HOVER EFFECT */
+.btn:hover{
+  background: var(--xprimary-linear-gradient);
+  color: var(--color-white);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+}
+
+
+@media(max-width:768px){
+  .section{
+    padding:60px 6%;
+  }
+
+  .section h1{
+    font-size:2rem;
+  }
+} 
+ .lo8{
+    float: left;
+    margin-top: 13px;
+    margin-left :20px;
+}
+    .badge{ 
+  margin-top: 1.5rem; 
+  display:inline-block;
+  background: rgba(255,255,255,0.12);
+  padding:0.35rem 1rem;
+  border-radius:20px;
+  font-size:0.85rem;
+  margin-bottom:3rem;
+} 
+</style>
+</head>
+<body> 
+    <a href="index.html"><img src="logo1-removebg-preview.png" width="120px" class="lo8"></a>
+<section class="section"> 
+  <span class="badge">Web Development </span>
+  <h1>Web design services in Kenya</h1>
+  <p>
+    We design and develop modern, user-friendly websites that help Kenyan businesses and individuals build a strong online presence. Whether you need a simple website or a powerful web system, we create solutions that are fast, secure, and easy to manage.
+  </p>
+
+  <div class="services">
+    <div class="service-item">
+      <h3>Static Websites</h3>
+      <p>Simple, fast-loading websites ideal for personal brands, startups, and small businesses.</p>
+    </div>
+
+    <div class="service-item">
+      <h3>Business / Corporate Websites</h3>
+      <p>Professional websites designed to build trust, showcase services, and strengthen your brand image.</p>
+    </div>
+
+    <div class="service-item">
+      <h3>E-Commerce Websites</h3>
+      <p>Online stores with secure payment integration, product management, and smooth customer experience.</p>
+    </div>
+
+    <div class="service-item">
+      <h3>Blog / News Websites</h3>
+      <p>Content-driven platforms for publishing articles, news, and updates with easy content control.</p>
+    </div>
+
+    <div class="service-item">
+      <h3>Portfolio Websites</h3>
+      <p>Clean and creative websites for professionals to showcase their work and achievements.</p>
+    </div>
+
+    <div class="service-item">
+      <h3>Educational / E-Learning Websites</h3>
+      <p>Platforms for online courses, training programs, and digital learning experiences.</p>
+    </div> 
+
+    <div class="service-item">
+      <h3>Social Media / Community Websites</h3>
+      <p>Interactive platforms that support user engagement, discussions, and community growth.</p>
+    </div>
+
+    <div class="service-item">
+      <h3>Web Applications (Systems)</h3>
+      <p>Custom web-based systems built to automate business processes and improve efficiency.</p>
+    </div>
+  </div>
+
+  <div class="cta">
+    <h2>Your Trusted Web Partner in Kenya</h2>
+    <p>We don’t just build websites — we create digital solutions that help your business grow with confidence and clarity.</p>
+    <a href="web Rate.html" class="btn">View Rate</a>
+    <a href="index.html?service=Cloud%20Accounting%20Solutions#contact" class="btn">Get Quote</a>
+  </div>
+</section>
+
+</body>
+</html>

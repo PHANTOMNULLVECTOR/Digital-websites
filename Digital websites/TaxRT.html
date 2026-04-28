@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tax Services Rate Card</title>
+
+  <style> 
+  :root{
+    --xprimary-linear-gradient: linear-gradient(90deg,
+    rgb(136, 32, 221)0%,
+     rgb(201, 59, 214)100%);  
+     --color-grey:#525252;
+  }
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #15103a, #6a2cff);
+      color: #fff;
+    }
+
+    /* ===== Header ===== */
+    .header {
+      padding: 80px 10%;
+      text-align: center;
+    }
+
+    .header h1 {
+      font-size: 42px;
+      margin-bottom: 15px;
+    }
+
+    .header p {
+      font-size: 16px;
+      opacity: 0.9;
+    }
+
+    /* ===== Rate Cards ===== */
+    .rate-container {
+      padding: 0 10% 80px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 35px;
+    }
+
+    .rate-card {
+      background: linear-gradient(135deg, #6a2cff, #7f39fb);
+      border-radius: 30px;
+      padding: 40px 30px;
+      box-shadow: 0 25px 50px rgba(0,0,0,0.35);
+      transition: transform 0.3s ease;
+    }
+
+    .rate-card:hover {
+      transform: translateY(-10px);
+    }
+
+    .rate-card h2 {
+      font-size: 24px;
+      margin-bottom: 20px;
+    }
+
+    .rate-card ul {
+      list-style: none;
+      margin-bottom: 30px;
+    }
+
+    .rate-card ul li {
+      margin-bottom: 12px;
+      font-size: 15px;
+      opacity: 0.95;
+    }
+
+    .price {
+      font-size: 32px;
+      font-weight: bold;
+      margin-bottom: 25px;
+    }
+
+    .price span {
+      font-size: 14px;
+      font-weight: normal;
+      opacity: 0.9;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 14px 35px;
+      background: #fff;
+      color: var(--color-grey);
+      border-radius: 40px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.3s ease;
+    }
+
+    .btn:hover {
+      background:var(--xprimary-linear-gradient); 
+      color: #ffffff;
+    } 
+
+    /* ===== Footer spacing ===== */
+    .footer-space {
+      height: 40px;
+    } 
+ .lo8{
+    float: left;
+    margin-top: 13px;
+    margin-left :20px;
+}
+  </style>
+</head>
+
+<body> 
+  <a href="index.html"><img src="logo1-removebg-preview.png" width="120px" class="lo8"></a>
+
+  <!-- ===== Page Header ===== -->
+  <div class="header">
+    <h1>Tax Services Rate Card</h1>
+    <p>Transparent pricing for individuals, businesses & corporations</p>
+  </div>
+
+  <!-- ===== Rate Cards ===== -->
+  <div class="rate-container">
+
+    <!-- Card 1 -->
+    <div class="rate-card">
+      <h2>Monthly VAT & PAYE</h2>
+      <ul>
+        <li>VAT returns preparation & filing</li>
+        <li>PAYE calculations & submissions</li>
+        <li>KRA compliance support</li>
+      </ul>
+      <div class="price">KES 2,000 <span>/ month</span></div>
+<a href="index.html?service=Monthly%20VAT%20%26%20PAYE&price=KES%202,000%20per%20month&source=Tax%20Services#contact" class="btn">
+ Instant Tax Filing Quote
+</a>
+
+
+    </div>
+
+    <!-- Card 2 -->
+    <div class="rate-card">
+      <h2>Income Tax Filing</h2>
+      <ul>
+        <li>Individuals (Salaried)</li>
+        <li>Individuals (Business Owners)</li>
+      </ul>
+      <div class="price">
+        KES 1,000 <span>/ year (salaried)</span><br><br>
+        KES 5,000 <span>/ year (business)</span>
+      </div>
+ <a href="index.html?service=Income%20Tax%20Filing&price=KES%201,000%20(salaried)%20/%20KES%205,000%20(business)&source=Tax%20Services#contact" class="btn">
+  Instant Tax Filing Quote
+</a>
+
+
+    </div>
+
+    <!-- Card 3 -->
+    <div class="rate-card">
+      <h2>Corporate Tax Preparation</h2>
+      <ul>
+        <li>Corporate tax computation</li>
+        <li>Annual returns filing</li>
+        <li>Full KRA compliance support</li>
+      </ul>
+      <div class="price">KES 10,000 <span>/ year</span></div>
+<a href="index.html?service=Corporate%20Tax%20Preparation&price=KES%2010,000%20per%20year&source=Tax%20Services#contact" class="btn">
+ Instant Tax Filing Quote
+</a>
+
+
+
+    </div>
+
+  </div>
+
+  <div class="footer-space"></div>
+
+</body>
+</html>
+
+
